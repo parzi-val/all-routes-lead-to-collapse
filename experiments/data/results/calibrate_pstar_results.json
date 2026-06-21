@@ -1,0 +1,313 @@
+{
+  "sink_thresh": 0.5,
+  "mae_threshold": 2.0,
+  "ground_truth": {
+    "gpt2-small": {
+      "L_star": 4,
+      "n_layers": 12,
+      "split": "calib"
+    },
+    "gpt2-medium": {
+      "L_star": 5,
+      "n_layers": 24,
+      "split": "calib"
+    },
+    "gpt2-large": {
+      "L_star": 11,
+      "n_layers": 36,
+      "split": "valid"
+    },
+    "gpt2-xl": {
+      "L_star": 29,
+      "n_layers": 48,
+      "split": "valid"
+    },
+    "pythia-160m": {
+      "L_star": 4,
+      "n_layers": 12,
+      "split": "calib"
+    },
+    "pythia-410m": {
+      "L_star": 6,
+      "n_layers": 24,
+      "split": "valid"
+    },
+    "pythia-1b": {
+      "L_star": 4,
+      "n_layers": 16,
+      "split": "calib"
+    },
+    "pythia-1.4b": {
+      "L_star": 4,
+      "n_layers": 24,
+      "split": "valid"
+    },
+    "pythia-2.8b": {
+      "L_star": 6,
+      "n_layers": 32,
+      "split": "valid"
+    }
+  },
+  "predictors": [
+    {
+      "predictor": "cv",
+      "p_star_median": 0.206914437469095,
+      "p_star_grid": 0.24214714714714716,
+      "grid_calib_mae": 2.3333333333333335,
+      "calib_mae": 3.6666666666666665,
+      "valid_mae": 9.0,
+      "calib_rows": [
+        {
+          "model": "pythia-160m",
+          "n_layers": 12,
+          "L_star": 4,
+          "L_pred": 1,
+          "error": 3,
+          "frac_err": 0.25
+        },
+        {
+          "model": "pythia-1b",
+          "n_layers": 16,
+          "L_star": 4,
+          "L_pred": 1,
+          "error": 3,
+          "frac_err": 0.1875
+        },
+        {
+          "model": "gpt2-small",
+          "n_layers": 12,
+          "L_star": 4,
+          "L_pred": null,
+          "error": null,
+          "frac_err": null
+        },
+        {
+          "model": "gpt2-medium",
+          "n_layers": 24,
+          "L_star": 5,
+          "L_pred": 0,
+          "error": 5,
+          "frac_err": 0.20833333333333334
+        }
+      ],
+      "valid_rows": [
+        {
+          "model": "pythia-2.8b",
+          "n_layers": 32,
+          "L_star": 6,
+          "L_pred": 0,
+          "error": 6,
+          "frac_err": 0.1875
+        },
+        {
+          "model": "gpt2-xl",
+          "n_layers": 48,
+          "L_star": 29,
+          "L_pred": 0,
+          "error": 29,
+          "frac_err": 0.6041666666666666
+        },
+        {
+          "model": "pythia-1.4b",
+          "n_layers": 24,
+          "L_star": 4,
+          "L_pred": 4,
+          "error": 0,
+          "frac_err": 0.0
+        },
+        {
+          "model": "gpt2-large",
+          "n_layers": 36,
+          "L_star": 11,
+          "L_pred": 7,
+          "error": 4,
+          "frac_err": 0.1111111111111111
+        },
+        {
+          "model": "pythia-410m",
+          "n_layers": 24,
+          "L_star": 6,
+          "L_pred": 0,
+          "error": 6,
+          "frac_err": 0.25
+        }
+      ]
+    },
+    {
+      "predictor": "ve1pre",
+      "p_star_median": 0.4442274365823126,
+      "p_star_grid": 0.5684234234234234,
+      "grid_calib_mae": 0.0,
+      "calib_mae": 2.6666666666666665,
+      "valid_mae": 11.8,
+      "calib_rows": [
+        {
+          "model": "pythia-160m",
+          "n_layers": 12,
+          "L_star": 4,
+          "L_pred": 4,
+          "error": 0,
+          "frac_err": 0.0
+        },
+        {
+          "model": "pythia-1b",
+          "n_layers": 16,
+          "L_star": 4,
+          "L_pred": null,
+          "error": null,
+          "frac_err": null
+        },
+        {
+          "model": "gpt2-small",
+          "n_layers": 12,
+          "L_star": 4,
+          "L_pred": 1,
+          "error": 3,
+          "frac_err": 0.25
+        },
+        {
+          "model": "gpt2-medium",
+          "n_layers": 24,
+          "L_star": 5,
+          "L_pred": 0,
+          "error": 5,
+          "frac_err": 0.20833333333333334
+        }
+      ],
+      "valid_rows": [
+        {
+          "model": "pythia-2.8b",
+          "n_layers": 32,
+          "L_star": 6,
+          "L_pred": 14,
+          "error": 8,
+          "frac_err": 0.25
+        },
+        {
+          "model": "gpt2-xl",
+          "n_layers": 48,
+          "L_star": 29,
+          "L_pred": 0,
+          "error": 29,
+          "frac_err": 0.6041666666666666
+        },
+        {
+          "model": "pythia-1.4b",
+          "n_layers": 24,
+          "L_star": 4,
+          "L_pred": 13,
+          "error": 9,
+          "frac_err": 0.375
+        },
+        {
+          "model": "gpt2-large",
+          "n_layers": 36,
+          "L_star": 11,
+          "L_pred": 4,
+          "error": 7,
+          "frac_err": 0.19444444444444445
+        },
+        {
+          "model": "pythia-410m",
+          "n_layers": 24,
+          "L_star": 6,
+          "L_pred": 0,
+          "error": 6,
+          "frac_err": 0.25
+        }
+      ]
+    },
+    {
+      "predictor": "cv_ve1",
+      "p_star_median": 0.07154711802974789,
+      "p_star_grid": 0.14426426426426428,
+      "grid_calib_mae": 0.0,
+      "calib_mae": 3.0,
+      "valid_mae": 10.4,
+      "calib_rows": [
+        {
+          "model": "pythia-160m",
+          "n_layers": 12,
+          "L_star": 4,
+          "L_pred": 2,
+          "error": 2,
+          "frac_err": 0.16666666666666666
+        },
+        {
+          "model": "pythia-1b",
+          "n_layers": 16,
+          "L_star": 4,
+          "L_pred": 1,
+          "error": 3,
+          "frac_err": 0.1875
+        },
+        {
+          "model": "gpt2-small",
+          "n_layers": 12,
+          "L_star": 4,
+          "L_pred": 2,
+          "error": 2,
+          "frac_err": 0.16666666666666666
+        },
+        {
+          "model": "gpt2-medium",
+          "n_layers": 24,
+          "L_star": 5,
+          "L_pred": 0,
+          "error": 5,
+          "frac_err": 0.20833333333333334
+        }
+      ],
+      "valid_rows": [
+        {
+          "model": "pythia-2.8b",
+          "n_layers": 32,
+          "L_star": 6,
+          "L_pred": 0,
+          "error": 6,
+          "frac_err": 0.1875
+        },
+        {
+          "model": "gpt2-xl",
+          "n_layers": 48,
+          "L_star": 29,
+          "L_pred": 0,
+          "error": 29,
+          "frac_err": 0.6041666666666666
+        },
+        {
+          "model": "pythia-1.4b",
+          "n_layers": 24,
+          "L_star": 4,
+          "L_pred": 4,
+          "error": 0,
+          "frac_err": 0.0
+        },
+        {
+          "model": "gpt2-large",
+          "n_layers": 36,
+          "L_star": 11,
+          "L_pred": 0,
+          "error": 11,
+          "frac_err": 0.3055555555555556
+        },
+        {
+          "model": "pythia-410m",
+          "n_layers": 24,
+          "L_star": 6,
+          "L_pred": 0,
+          "error": 6,
+          "frac_err": 0.25
+        }
+      ]
+    }
+  ],
+  "verdict": {
+    "best_predictor": "cv",
+    "p_star": 0.206914437469095,
+    "calib_mae": 3.6666666666666665,
+    "valid_mae": 9.0,
+    "predictive": false,
+    "text": "DESCRIPTIVE ONLY \u2014 best predictor 'cv' has valid MAE=9.00L > 2.0L.\n  Paper fix: remove the P* threshold claim; describe P(l) as a post-hoc summary.\n  If you want to keep the claim, restrict scope to the calibration architectures only."
+  }
+}
