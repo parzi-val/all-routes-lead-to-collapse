@@ -10,7 +10,7 @@ Code and data for the paper **All Routes Lead to Collapse** by K. R. Balasubrama
 > within-model ablations show the routing mechanism *causes* it. What varies is the form, set by
 > each router's positional brake; the mechanism does not.
 
-**Paper:** arXiv (link added once announced).
+**Paper:** [arXiv:2606.22325](https://arxiv.org/abs/2606.22325) (cs.LG).
 
 ## What's here
 
@@ -39,15 +39,16 @@ in the notebook.
 ## Citation
 
 ```bibtex
-@article{balasubramanian2026routes,
-  title   = {All Routes Lead to Collapse},
-  author  = {Balasubramanian, K. R.},
-  journal = {arXiv preprint},
-  year    = {2026}
+@misc{balasubramanian2026routesleadcollapse,
+      title={All Routes Lead to Collapse},
+      author={K. R. Balasubramanian},
+      year={2026},
+      eprint={2606.22325},
+      archivePrefix={arXiv},
+      primaryClass={cs.LG},
+      url={https://arxiv.org/abs/2606.22325},
 }
 ```
-
-(arXiv identifier to be added once the preprint is announced.)
 
 ## License
 
